@@ -1,0 +1,6 @@
+# Example for Python
+echo "venv/
+*.pyc
+__pycache__/
+.env
+.DS_Store" > .gitignore
