@@ -13,12 +13,12 @@ class Mysqldb:
             self.connection = mysql.connector.connect(
                 host="localhost",
                 user="python",
-                password="mind$123",
-                database="python",
+                password="Mind#123",
+                database="mypython",
                 pool_reset_session=True
 
             )
-            
+            # print("----Connected to MySQL database--")   
         except Exception as e:
             self.connection = e
     def getConnection(self):
